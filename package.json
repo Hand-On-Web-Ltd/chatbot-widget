@@ -1,0 +1,14 @@
+{
+  "name": "handonweb-chatbot-widget",
+  "version": "1.0.0",
+  "description": "Simple AI chatbot widget for small businesses - by Hand On Web",
+  "main": "widget.min.js",
+  "homepage": "https://www.handonweb.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/handonweb/chatbot-widget"
+  },
+  "keywords": ["chatbot", "widget", "whatsapp", "ai", "small-business"],
+  "author": "Hand On Web Ltd <outreach@handonweb.com> (https://www.handonweb.com)",
+  "license": "MIT"
+}
